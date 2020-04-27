@@ -3,7 +3,8 @@
 ## Creating an account
 While on the homepage, navigate to the Sign Up page at the top left.
 A page with forms to fill out should appear. Fill the forms out with your information
-and click submit.
+and click submit. 
+Currently, there is no redirect after signing in. You will have to login with the information you have submitted
 
 <img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/Signup.png" height="350" style="float:left"/>
 
@@ -38,3 +39,6 @@ You can also change the mode of measurement by using the Unit dropdown menu. The
 To convert units, enter a number on either side. The units should automatically convert as you type.
 
 <img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/ConvertedWeight.png" height="350" style="float:left"/>
+
+# Disclaimers
+* Optimal visuals with full-screened browser.
