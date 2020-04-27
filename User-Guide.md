@@ -43,8 +43,20 @@ To convert units, enter a number on either side. The units should automatically 
 # Security Caveats
 * The main page ('/') is unprotected (aka you don't need to login to get to it)
 * The other pages (/calculator, /inventory, /converter) are protected. Aka you need to login first to get to them. 
-* Include the fact that if you try to access the protected routes while not being authenticated, you get sent to the "Unauthorized page"
-* Include the fact that if you try to access a non-existing route, you get sent to the "Not Found page"
+* Accessing the protected routes while not being authenticated, you get sent to the "Unauthorized page"
+
+<img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/Unauthorized.png" height="350" style="float:left"/>
+
+
+* Accessing a non-existing route, you get sent to the "Not Found page"
+
+<img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/Error404.png" height="350" style="float:left"/>
+
+
 * In the Calculator page, if you try to calculate weight that exceeds the weight you have in your inventory you get a warning to re-enter a new input
+
+<img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/CalcError.png" height="350" style="float:left"/>
+
 * In the Calculator page, if you try to calculate weight that is equal to or less than the bar type you have in your inventory (15kg/35lbs for women, 20kg/45 lbs for men), it gives you a warning to re-enter a new input
 
+<img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/LessBar.png" height="350" style="float:left"/>
