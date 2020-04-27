@@ -3,6 +3,9 @@ This application helps you calculate the weight you need to add on for your lift
 
 # Contact Us
 Gian Calica : gcalica@hawaii.edu
+
 Tysen Imai-Toyama : Tysen4@hawaii.edu
+
 Mercedez Castro : mercedez@hawaii.edu
+
 Hyosung Song : hyosuns@hawaii.edu
