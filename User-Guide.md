@@ -30,7 +30,7 @@ Enter a weight, within your inventory capabilities and click calculate to displa
 
 <img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/AddedWeight.png" height="350" style="float:left"/>
 
-You can also change the mode of measurement by using the Unit dropdown menu. You can switch between kilograms and pounds.
+You can also change the mode of measurement by using the Unit dropdown menu. The mode of measurement can be switched between kilograms and pounds.
 
 <img src="https://github.com/ICS427JFam/BarbellBuddy/blob/master/BarbellBuddyWikiImages/CalculatorMetricChange.png" height="350" style="float:left"/>
 
